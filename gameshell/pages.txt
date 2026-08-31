@@ -1,0 +1,151 @@
+[SPLASH]
+id=0
+title=CSE726:Introduction to Cryptography | SUMMER26 | BRACU | FINAL PROJECT
+bgcolor=0
+fgcolor=a
+vx=0
+hx=0
+showtitle=true
+titledecor=true
+vgap=true
+hgap=false
+nextPage=1,0
+content=8
+Submitted By: Adib Hossain(1000062921) & Tasnim Ullah Shakib(1000056026)
+Submitted To: Dr. M Iqbal Hossain
+Submitted At: 01/09/2026
+
+Press [ENTER] to select or proceed
+Press [UP] or [DOWN] to navigate menu
+Press [BACKSPACE] to go back to previous page
+Press [ESC] to quit application
+VALIGN=1
+HALIGN=1
+[/SPLASH]
+[SPLASH]
+id=1
+title=C O N T R O L S
+bgcolor=8
+fgcolor=0
+vx=0
+hx=0
+showtitle=true
+titledecor=false
+vgap=true
+hgap=false
+nextPage=-1,-1
+content=4
+Press [ENTER] to select or proceed
+Press [UP] or [DOWN] to navigate menu
+Press [BACKSPACE] to go back to previous page
+Press [ESC] to quit application
+VALIGN=1
+HALIGN=1
+[/SPLASH]
+[MENU]
+select=0
+nextMenus=2
+1,1
+0,1
+id=0
+title=H O M E
+bgcolor=0
+fgcolor=6
+vx=0
+hx=0
+showtitle=true
+titledecor=false
+vgap=true
+hgap=true
+content=2
+ALGORITHMS
+CONTROLS
+VALIGN=1
+HALIGN=1
+[/MENU]
+[MENU]
+select=0
+nextMenus=3
+1,2
+1,3
+1,4
+id=1
+title=A L G O R I T H M S
+bgcolor=0
+fgcolor=4
+vx=0
+hx=0
+showtitle=true
+titledecor=true
+vgap=true
+hgap=false
+content=3
+Classical Cryptography
+Symmetric-Key Cryptography
+Public-Key Cryptography
+VALIGN=1
+HALIGN=1
+[/MENU]
+[MENU]
+select=0
+nextMenus=2
+2,1
+2,2
+id=2
+title=Classical Cryptography
+bgcolor=0
+fgcolor=a
+vx=0
+hx=0
+showtitle=true
+titledecor=true
+vgap=true
+hgap=false
+content=2
+Substitution Cipher
+Double Transposition
+VALIGN=1
+HALIGN=1
+[/MENU]
+[MENU]
+select=0
+nextMenus=2
+3,1
+3,2
+id=3
+title=Symmetric-Key Cryptography
+bgcolor=0
+fgcolor=d
+vx=0
+hx=0
+showtitle=true
+titledecor=true
+vgap=true
+hgap=false
+content=2
+DES
+AES
+VALIGN=1
+HALIGN=1
+[/MENU]
+[MENU]
+select=0
+nextMenus=2
+4,1
+4,2
+id=4
+title=Public-Key Cryptography
+bgcolor=0
+fgcolor=b
+vx=0
+hx=0
+showtitle=true
+titledecor=true
+vgap=true
+hgap=false
+content=2
+RSA
+ECC
+VALIGN=1
+HALIGN=1
+[/MENU]

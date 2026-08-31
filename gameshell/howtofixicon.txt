@@ -1,0 +1,7 @@
+Run these commands in cmd that was opened in the parent folder of "gameshell":
+
+attrib +r "gameshell"
+attrib +h +s "gameshell\desktop.ini"
+attrib +h "gameshell\gameshell_icon.ico"
+
+Then restart file explorer.

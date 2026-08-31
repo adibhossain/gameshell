@@ -1,0 +1,42 @@
+[SPLASH]
+id=0
+title=W E L C O M E
+bgcolor=0
+fgcolor=a
+vx=0
+hx=0
+showtitle=true
+titledecor=true
+vgap=true
+hgap=true
+nextPage=1,0
+content=3
+THIS IS DEFAULT TEXT off this splash screen
+THIS IS ALSO DEFAULT TEXT
+THIS IS DEFAULT TEXT IN THIRD AND FINAL LINE
+VALIGN=1
+HALIGN=1
+[/SPLASH]
+[MENU]
+select=0
+nextMenus=3
+-1,-1
+-1,-1
+-1,-1
+id=0
+title=Home
+bgcolor=f
+fgcolor=0
+vx=0
+hx=0
+showtitle=true
+titledecor=true
+vgap=true
+hgap=false
+content=3
+THIS IS DEFAULT TEXT
+THIS IS ALSO DEFAULT TEXT
+THIS IS DEFAULT TEXT IN THIRD AND FINAL LINE
+VALIGN=1
+HALIGN=1
+[/MENU]
